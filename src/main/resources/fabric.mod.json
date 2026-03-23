@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "autonomation",
+  "version": "${version}",
+  "name": "Autonomation",
+  "description": "Mechanical Arm and Armory blocks for automated mining",
+  "authors": ["Autonomation"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.autonomation.Autonomation"],
+    "client": ["com.autonomation.client.AutonomationClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

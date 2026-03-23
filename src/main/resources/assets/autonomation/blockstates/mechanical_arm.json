@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north,powered=false": { "model": "autonomation:block/mechanical_arm" },
+    "facing=south,powered=false": { "model": "autonomation:block/mechanical_arm", "y": 180 },
+    "facing=east,powered=false": { "model": "autonomation:block/mechanical_arm", "y": 90 },
+    "facing=west,powered=false": { "model": "autonomation:block/mechanical_arm", "y": 270 },
+    "facing=up,powered=false": { "model": "autonomation:block/mechanical_arm", "x": 270 },
+    "facing=down,powered=false": { "model": "autonomation:block/mechanical_arm", "x": 90 },
+    "facing=north,powered=true": { "model": "autonomation:block/mechanical_arm" },
+    "facing=south,powered=true": { "model": "autonomation:block/mechanical_arm", "y": 180 },
+    "facing=east,powered=true": { "model": "autonomation:block/mechanical_arm", "y": 90 },
+    "facing=west,powered=true": { "model": "autonomation:block/mechanical_arm", "y": 270 },
+    "facing=up,powered=true": { "model": "autonomation:block/mechanical_arm", "x": 270 },
+    "facing=down,powered=true": { "model": "autonomation:block/mechanical_arm", "x": 90 }
+  }
+}

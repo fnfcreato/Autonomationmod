@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ICI",
+    "KHK",
+    "ISI"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "C": { "item": "minecraft:chest" },
+    "K": { "item": "minecraft:chain" },
+    "H": { "item": "minecraft:hopper" },
+    "S": { "item": "minecraft:smooth_stone" }
+  },
+  "result": {
+    "id": "autonomation:armory",
+    "count": 1
+  }
+}
